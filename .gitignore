@@ -1,0 +1,9 @@
+﻿node_modules/
+_deploy/
+_ref-noel-nocturne/
+_tools/
+vision/
+*.bak.html
+index-old-gesture.html
+index-noel-nocturne.bak.html
+.DS_Store
